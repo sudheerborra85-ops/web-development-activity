@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Student portfolio of a first-year B.Tech AI & Machine Learning student.">
+  <title>Sudheer | Student Portfolio</title>
+  <style>
+    :root{--navy:#101a36;--blue:#4169e1;--cyan:#67e8f9;--ink:#172033;--muted:#64748b;--paper:#f5f7ff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+    header{background:linear-gradient(130deg,#101a36,#263f83 65%,#0e7490);color:white;padding:22px max(7vw,24px) 88px}
+    nav{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.brand{font-weight:800;letter-spacing:.08em;font-size:1.1rem}nav a{color:#e8f4ff;text-decoration:none;margin-left:18px;font-size:.94rem}nav a:hover{color:var(--cyan)}
+    .hero{max-width:980px;margin:85px auto 0}.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.05;margin:14px 0}.hero p{max-width:650px;color:#dbeafe;font-size:1.1rem}.btn{display:inline-block;margin-top:18px;padding:12px 22px;border-radius:999px;background:var(--cyan);color:#10213b;text-decoration:none;font-weight:800}
+    main{max-width:1000px;margin:-38px auto 0;padding:0 22px 70px}.panel{background:white;border:1px solid #e5eaf5;border-radius:20px;padding:30px;margin-bottom:22px;box-shadow:0 15px 45px #1e2a4a0b}.section-title{margin:0 0 18px;font-size:1.55rem;color:var(--navy)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}.tile{padding:18px;border-radius:14px;background:#f2f6ff}.tile h3{margin:0 0 6px;color:#24428d}.tile p{margin:0;color:var(--muted)}.tags{display:flex;gap:10px;flex-wrap:wrap}.tag{background:#eaf1ff;color:#23418c;padding:8px 13px;border-radius:999px;font-weight:650;font-size:.9rem}
+    a{color:#3158bd}.contact a{font-weight:700}footer{text-align:center;color:var(--muted);padding:25px}
+    @media(max-width:600px){header{padding-bottom:72px}nav a{margin:0 12px 0 0}.hero{margin-top:62px}.panel{padding:22px}}
+  </style>
+</head>
+<body>
+<header>
+  <nav><div class="brand">STUDENT PORTFOLIO</div><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#learning">Learning</a><a href="#contact">Contact</a></div></nav>
+  <div class="hero"><div class="eyebrow">First-year B.Tech · AI &amp; ML</div><h1>Hello, I'm Sudheer.</h1><p>An enthusiastic student exploring web development, Python programming and the exciting possibilities of Artificial Intelligence and Machine Learning.</p><a class="btn" href="#about">Explore my portfolio ↓</a></div>
+</header>
+<main>
+  <section class="panel" id="about"><h2 class="section-title">About Me</h2><p>I am a first-year B.Tech student interested in building useful digital experiences and strengthening my programming fundamentals. I enjoy learning by practising, experimenting and creating small projects.</p></section>
+  <section class="panel" id="skills"><h2 class="section-title">Technical Skills</h2><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Python</span><span class="tag">Git &amp; GitHub</span><span class="tag">Responsive Design</span><span class="tag">AI &amp; ML — Learning</span></div></section>
+  <section class="panel" id="learning"><h2 class="section-title">What I'm Learning</h2><div class="grid"><article class="tile"><h3>Web Development</h3><p>Creating structured, responsive pages with HTML and CSS.</p></article><article class="tile"><h3>Python Programming</h3><p>Practising functions, loops, OOP and problem solving.</p></article><article class="tile"><h3>Git &amp; GitHub</h3><p>Learning branches, commits, merges and pull requests.</p></article></div></section>
+  <section class="panel contact" id="contact"><h2 class="section-title">Contact</h2><p>Let's connect and learn together.</p><p>GitHub: <a href="https://github.com/sudheerborra85-ops" target="_blank" rel="noreferrer">github.com/sudheerborra85-ops</a></p></section>
+</main>
+<footer>© <span id="year"></span> Sudheer · Built with HTML &amp; CSS</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
